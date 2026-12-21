@@ -2,7 +2,7 @@ import { initInterfaceEnhancements } from "./src/ui-enhancements.js";
 import { groupIban, validateIban } from "./src/iban.js";
 
 const STORAGE_KEY = "eurotrustBankingState";
-const STARTING_BALANCE = 60000;
+const STARTING_BALANCE = 0;
 const ADMIN_BALANCE = 6000000;
 const SIEGLINDE_BALANCE = 200000;
 const SAVINGS_GOAL = 20000;
