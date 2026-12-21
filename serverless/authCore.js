@@ -106,6 +106,8 @@ async function registerUser(db, body) {
     email,
     userId,
     isAdmin: false,
+    balance: 0,
+    savings: 0,
     mustChangePassword: false,
     createdAt: new Date(),
     updatedAt: new Date()
